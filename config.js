@@ -1,12 +1,13 @@
 /**
- * ZAR STUDIO — PAKET DASAR (REPO: zar-paket-dasar)
+ * ZAR STUDIO — TEMA 02: JAVANESE ROYAL (SOGAN)
+ * PAKET STANDAR (REPO: zar-standar-tema-02)
  * ---------------------------------------------------
  * Cukup edit file ini untuk setiap pesanan baru.
  */
-window.DASAR_CONFIG = {
+window.STANDAR_CONFIG = {
   brand: {
     name: "ZAR STUDIO",
-    tier: "Paket Dasar",
+    tier: "Paket Standar • Tema 02",
     instagram: "https://instagram.com/zar.studio.id",
     instagramHandle: "@zar.studio.id",
     whatsapp: "https://wa.me/6285709141350",
@@ -21,20 +22,23 @@ window.DASAR_CONFIG = {
     monogram: "P&W",
     shortTitle: "Pria & Wanita",
     dateDisplay: "18 . 07 . 2027",
-    fullDateDisplay: "Minggu, 18 Juli 2027",
     targetDateISO: "2027-07-18T09:00:00+07:00",
-    coverPhoto: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80",
+    coverPhoto: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+    saveDatePhoto: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80",
+    closingPhoto: "https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=800&q=80",
     bride: {
       nick: "Nama Wanita",
       fullName: "Nama Lengkap Mempelai Wanita",
       childOrder: "Putri dari Bapak Nama Ayah & Ibu Nama Ibu",
-      photo: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=600&q=80"
+      instagram: "@instagram_wanita",
+      photo: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=700&q=80"
     },
     groom: {
       nick: "Nama Pria",
       fullName: "Nama Lengkap Mempelai Pria",
       childOrder: "Putra dari Bapak Nama Ayah & Ibu Nama Ibu",
-      photo: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80"
+      instagram: "@instagram_pria",
+      photo: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80"
     }
   },
 
@@ -45,9 +49,12 @@ window.DASAR_CONFIG = {
 
   audioUrl: "assets/music.mp3",
 
-  // 1 Lapisan latar tema ringan (cukup bg.webp di folder assets/)
+  // 3 LAPISAN ILUSTRASI 2.5D TEMA 02 JAVANESE ROYAL (di folder assets/)
+  // Pastikan fg-left.webp dan fg-right.webp berlatar transparan (PNG -> WebP)
   layers: {
-    background: "assets/bg.webp"
+    background: "assets/bg.webp",
+    fgLeft: "assets/fg-left.webp",
+    fgRight: "assets/fg-right.webp"
   },
 
   events: [
@@ -56,10 +63,10 @@ window.DASAR_CONFIG = {
       day: "Minggu",
       dateNum: "18",
       monthYear: "Juli 2027",
-      time: "09:00 WIB - Selesai",
-      venue: "Nama Gedung / Lokasi Akad",
+      time: "08:00 WIB - Selesai",
+      venue: "Nama Gedung / Lokasi Acara",
       address: "Alamat Lengkap Lokasi Acara",
-      mapUrl: "https://maps.google.com/?q=Bandar+Lampung"
+      mapUrl: "https://maps.google.com/?q=Yogyakarta"
     },
     {
       title: "Resepsi",
@@ -67,17 +74,39 @@ window.DASAR_CONFIG = {
       dateNum: "18",
       monthYear: "Juli 2027",
       time: "11:00 WIB - Selesai",
-      venue: "Nama Gedung / Lokasi Resepsi",
+      venue: "Nama Gedung / Lokasi Acara",
       address: "Alamat Lengkap Lokasi Acara",
-      mapUrl: "https://maps.google.com/?q=Bandar+Lampung"
+      mapUrl: "https://maps.google.com/?q=Yogyakarta"
     }
   ],
 
-  // 2 FOTO GALERI PAKET DASAR
+  // 3 TAHAP LOVE STORY RINGKAS
+  loveStory: [
+    { year: "2022", stage: "Awal Bertemu", text: "Diperkenalkan dalam sebuah acara budaya keluarga, percakapan sederhana menjadi awal cerita kami." },
+    { year: "2025", stage: "Lamaran", text: "Dengan restu kedua keluarga besar, prosesi lamaran berlangsung hangat penuh doa." },
+    { year: "2027", stage: "Pernikahan", text: "Atas izin Allah SWT, kami memulai babak baru membangun keluarga yang sakinah, mawaddah, warahmah." }
+  ],
+
+  // 6 BINGKAI FOTO GALERI STANDAR
   gallery: [
     { src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80", frame: "arch", caption: "Momen I" },
-    { src: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80", frame: "arch", caption: "Momen II" }
+    { src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80", frame: "rect", caption: "Momen II" },
+    { src: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80", frame: "oval", caption: "Momen III" },
+    { src: "https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=700&q=80", frame: "rect", caption: "Momen IV" },
+    { src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=80", frame: "arch", caption: "Momen V" },
+    { src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80", frame: "rect", caption: "Momen VI" }
   ],
+
+  gifts: [
+    { bank: "Nama Bank / E-Wallet 1", accountNumber: "Contoh Nomor Rekening", accountName: "Nama Pemilik Rekening" },
+    { bank: "Nama Bank / E-Wallet 2", accountNumber: "Contoh Nomor Rekening", accountName: "Nama Pemilik Rekening" }
+  ],
+
+  shippingGift: {
+    recipient: "Nama Penerima Kado",
+    phone: "Contoh Nomor WhatsApp",
+    address: "Contoh Alamat Lengkap Pengiriman Kado"
+  },
 
   rsvpEndpoint: "https://sheetdb.io/api/v1/7t3g53jyyqrte",
 
